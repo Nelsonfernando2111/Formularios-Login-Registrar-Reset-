@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Registrar</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" 
+          rel="stylesheet" 
+          integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" 
+          crossorigin="anonymous">
+    <link rel="stylesheet" href="./global.css">
+  </head>
+  <body>
+    <div class="container-md d-flex justify-content-center align-items-center" style="height: 100vh;">
+      <form action="" class="shadow p-3 mb-5 bg-body rounded custom-width meuform">
+        <h3 class="text-center">Registrar</h3>
+
+        <div class="mb-3">
+          <label for="nome" class="form-label">Nome</label>
+          <input type="text" class="form-control" id="nome" placeholder="Nome">
+        </div>
+
+        <div class="mb-3">
+          <label for="email" class="form-label">Email</label>
+          <input type="email" class="form-control" id="email" placeholder="email@gmail.com">
+        </div>
+
+        <div class="mb-3">
+          <label for="senha" class="form-label">Senha</label>
+          <input type="password" id="senha" class="form-control" aria-describedby="passwordHelpBlock">
+
+          <div class="form-check mt-2">
+            <input class="form-check-input p-2" type="checkbox" id="termos">
+            <label class="form-check-label" for="termos">
+              Aceito todos os termos e condições
+            </label>
+          </div>
+
+          <div id="passwordHelpBlock" class="form-text d-flex justify-content-center p-2">
+            <button class="btn btn-primary w-100" type="button">Registrar</button>
+          </div>
+
+          <div class="text-center mt-2">
+            <span>Já tem uma conta? </span>
+            <a href="#" class="link-primary">Login</a>
+          </div>
+        </div>
+      </form>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" 
+            integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" 
+            crossorigin="anonymous"></script>
+  </body>
+</html>

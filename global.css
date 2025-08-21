@@ -1,0 +1,9 @@
+.custom-width {
+    width: 35%;
+}
+ .meuform{
+  width: 35%;
+  background: linear-gradient(to bottom,#1a61d8, black );
+  color: white; 
+  font-weight: bold;
+   }
